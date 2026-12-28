@@ -1,0 +1,14 @@
+{
+  "description": "Names the current step at the start, keeps to the rules in .clone/rules.json, and passes a finished step on to the next skill. Silent in projects without a .clone folder.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "timeout": 20, "command": "python \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook || python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook" }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "*", "hooks": [{ "type": "command", "timeout": 20, "command": "python \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook || python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook" }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "timeout": 60, "command": "python \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook || python3 \"${CLAUDE_PLUGIN_ROOT}/skills/clone-any-saas/scripts/clone.py\" hook" }] }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "clone-any-saas",
+  "plugins": [
+    {
+      "name": "clone-any-saas",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
