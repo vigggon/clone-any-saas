@@ -1,7 +1,7 @@
 {
   "name": "clone-any-saas",
   "description": "Skills and hooks for cloning a SaaS product with coding agents: sandbox, guardrails, documentation, skip list, parallel build, persona testing until it is quiet.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": {
     "name": "vigggon"
   },

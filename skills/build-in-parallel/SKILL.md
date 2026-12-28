@@ -35,7 +35,7 @@ Something the spec does not say: choose the simplest thing, write it in the spec
 Nothing on screen without a working function behind it. Features marked leave-out, and what a spec lists under Left out, are not built or shown.
 Works in the running product, not only in its test: change its status in features/<area>.tsv to built. Only that word.
 Run only the tests of what you touched, plus format, lint and types. Do not push.
-Stop the servers you started and delete your scratch files. Something wrong in another area: report it, do not fix it.
+Servers you start listen on 127.0.0.1 only, so that the firewall does not ask the user. Stop them and delete your scratch files. Something wrong in another area: report it, do not fix it.
 Done by <time>; then stop and say what is left.
 Report: features finished by id, test results in numbers, what you left and why, shared files you changed.
 ```
